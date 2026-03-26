@@ -1,0 +1,49 @@
+.hero-section {
+  padding-top: 60px;
+  background-color: var(--bg-color);
+}
+
+.category {
+  color: var(--primary-color);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-bottom: 12px;
+  letter-spacing: 1px;
+}
+
+.hero-title {
+  font-size: 42px;
+  color: var(--text-color);
+  margin-bottom: 24px;
+  font-family: 'Prompt', sans-serif;
+  line-height: 1.2;
+}
+
+.meta-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--secondary-text);
+  font-size: 14px;
+  margin-bottom: 40px;
+}
+
+.separator {
+  color: #ccc;
+}
+
+.hero-intro {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+  border-left: 4px solid var(--primary-color);
+  padding-left: 24px;
+  margin-bottom: 40px;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 32px;
+  }
+}
